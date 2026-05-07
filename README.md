@@ -45,9 +45,13 @@ The project demonstrates how real-world banking operations can be modeled using 
 
 ```bash
 python bank_account.py
+```
 
 ---
 
+## 📷 Sample Output
+
+```text
 Account Created Successfully
 
 Amount Deposited: 5000
@@ -55,3 +59,4 @@ Current Balance: 5000
 
 Amount Withdrawn: 2000
 Remaining Balance: 3000
+```
